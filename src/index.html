@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- META -->
+    <title>PopChoice</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="AI movie recommender." />
+    <!-- STYLES -->
+    <link
+      rel="preload"
+      href="styles/index.css"
+      as="style"
+      onload="this.rel='stylesheet'"
+    />
+    <!-- FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Carter+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&display=swap"
+    />
+  </head>
+  <body>
+    <header class="container">
+      <img
+        src="/logo.png"
+        srcset="/logo.png 1x, /logo-large.png 2x"
+        width="100"
+        height="110"
+        alt="Logo. Very cute popcorn looking at you."
+      />
+      <h1 id="name">PopChoice</h1>
+      <h1 id="count" class="count hidden"></h1>
+    </header>
+
+    <main class="container">
+      <section id="result" class="result content hidden"></section>
+
+      <form id="general" class="content">
+        <div class="textarea-wrapper">
+          <input
+            required
+            placeholder=" "
+            name="people"
+            id="people"
+            class="input"
+            type="number"
+            min="1"
+            max="10"
+            aria-label="How many people?"
+          />
+          <p class="fake-placeholder">How many people?</p>
+        </div>
+
+        <div class="textarea-wrapper">
+          <textarea
+            required
+            placeholder=" "
+            name="time"
+            id="time"
+            class="input"
+            aria-label="How much time do you have?"
+          ></textarea>
+          <p class="fake-placeholder">How much time do you have?</p>
+        </div>
+
+        <button type="submit">Start</button>
+      </form>
+    </main>
+
+    <script type="module" src="scripts/index.js" defer></script>
+  </body>
+</html>
